@@ -1,0 +1,108 @@
+/* CSS змінні */
+:root {
+    --color-primary: #2D0040;
+    --color-accent: #9B59B6;
+    --color-bg: #f5f5f5;
+    --color-text: #222;
+
+    --spacing-sm: 10px;
+    --spacing-md: 20px;
+}
+
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Базові стилі */
+body {
+    font-family: 'Quicksand', sans-serif;
+    line-height: 1.6;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+header {
+    background: var(--color-primary);
+    color: white;
+    padding: var(--spacing-md);
+    text-align: center;
+}
+
+/* Navigation */
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    background: #eee;
+}
+
+nav a {
+    display: block;
+    padding: var(--spacing-sm);
+    text-decoration: none;
+    color: black;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a:focus {
+    color: white;
+    background: var(--color-accent);
+}
+
+/* Layout */
+main {
+    display: flex;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md);
+}
+
+article {
+    flex: 1;
+}
+
+aside {
+    flex: 0 0 280px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: var(--spacing-md);
+}
+
+th, td {
+    border: 1px solid var(--color-accent);
+    padding: var(--spacing-sm);
+    text-align: center;
+}
+
+tbody tr:nth-child(even) {
+    background: #eee;
+}
+
+/* Images */
+img {
+    width: 100%;
+    max-width: 200px;
+}
+
+/* Cards */
+figure {
+    margin-bottom: var(--spacing-md);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: var(--spacing-md);
+    background: var(--color-primary);
+    color: white;
+}
